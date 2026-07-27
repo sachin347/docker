@@ -9,6 +9,6 @@ RUN npm install
 COPY . .
 
 VOLUME [ "/temp" ]
-EXPOSE 80
+EXPOSE 90
 
 CMD [ "npm", "start" ]
